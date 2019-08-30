@@ -7,5 +7,8 @@
 ## Running MCS compiler
 
 ## Check the results
-< Previous page - Home
-> Next page - The Syntax
+
+
+[↩ Previous Page - Home](https://github.com/TheMrZZ/mcs/wiki) 
+
+↪ Next page - Syntax
