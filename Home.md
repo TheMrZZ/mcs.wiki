@@ -21,12 +21,38 @@ def main():
     # This function runs each tick
     as @a if right_click[@s] > 0:
         /say Hello! I'm right clicking.
+        right_click[@s] = 0
 ```
 
 Result:
 ```mcfunction
-# File datapack/tags/functions/tick.json
+#----------------------------------------#
+# File datapack/tags/functions/tick.json #
+#----------------------------------------#
 {
-  value
+    "values": [
+        "datapack:main"
+    ]
 }
+
+#----------------------------------------#
+# File datapack/tags/functions/load.json #
+#----------------------------------------#
+{
+    "values": [
+        "datapack:load"
+    ]
+}
+
+#------------------------#
+# Function datapack:load #
+#------------------------#
+scoreboard objectives add right_click minecraft.used:minecraft.carrot_on_a_stick
+
+#------------------------#
+# Function datapack:main #
+#------------------------#
+
+# This function runs each tick
+execute as @a if score @s right_click matches 1.. run function datapack:main_as1
 ```
