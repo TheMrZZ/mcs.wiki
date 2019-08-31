@@ -1,5 +1,5 @@
 # Variables
-MCS variables are divided in two categories: static and dynamic variables. Both of them can be created and assigned outside of a function. However, variables declared outside of a function are **constants**: their values can't be changed.
+MCS variables are divided in two categories: static and dynamic variables. Both of them can be created and assigned outside of a function. However, variables declared outside of a function are **constants**: their value can't be changed.
 
 ## Table of Content
 * [Static variables](#static-variables)
