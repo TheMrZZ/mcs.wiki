@@ -1,5 +1,5 @@
 # Syntax
-MCS has an easy syntax, derived directly from Python's syntax.
+MCS has an easy syntax, directly derived from Python's syntax.
 
 Learn everything about MCS syntax in this section!
 
