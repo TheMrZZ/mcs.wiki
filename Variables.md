@@ -33,39 +33,11 @@ Static variables act like Python variables. If you replaced `/say Hello!` by `pr
 ## Dynamic variables
 MCS has a concept of **dynamic variables**, which currently can take two forms: a score or an entity variable. They are evaluated **at runtime**, which means when the function is actually called in Minecraft.
 
-### Score variables
-Score variables are referencing a particular objective. They are a much easier way to manipulate scoreboard's values. You can use them to get or change values, make complex operations etc... In a clearer and simpler way.
+They are very light and powerful, but are unusual, since this concept does not exist in a classical programming language - or in Minecraft. Learn everything about them here:
+* [Score variables](https://github.com/TheMrZZ/mcs/wiki/Score-variables)
+* [Entity variables](https://github.com/TheMrZZ/mcs/wiki/Entity-variables)
 
-Score variables are declared with the keyword `score`, followed by an [objective's criterion](https://minecraft.gamepedia.com/Scoreboard#Objectives), and a potential display name:
-```python
-# Keeps track of the number of right clicks made by a player
-right_click = score minecraft.used:minecraft.carrot_on_a_stick
-kill_death_ratio = score dummy
-number_of_deaths = score deathCount 'Number of deaths !'
-number_of_kills = score playerKillCount 'Number of kills !'
-```
-These variables will be added in a Minecraft function, which will automatically create the objectives when the user starts a world, or reload the datapack.
-
-To check a player's score, just add the selector in square brackets right after the score: `right_click[@s]`, `right_click[@r]`, `right_click['TheMrZZ']`, `right_click[@a[name='TheMrZZ',limit=1]]`.
-
-You can act on a score value with classical Python's operator:
-```python
-def calculate_kd():
-    # Kill/Death ratio is the number of kills divided by the sum of kills and deaths. 1 kill 1 death = 0.5 K/D ratio.
-    execute as @a:
-        kill_death_ratio[@s] = 100 * number_of_kills[@s] / (number_of_kills[@s] + number_of_deaths[@s])
-```
-
-Finally, you could
-### Entity variables    
-```
-
-They are declared this way:
-```mcfunction
-# Score variables
-right_click = score minecraft.
-```
-
+***
 [↩ Previous Page - Commands](https://github.com/TheMrZZ/mcs/wiki/Commands) 
 
-[↪ Next Page - None](https://github.com/TheMrZZ/mcs/wiki/) 
+[↪ Next Page - Score variables](https://github.com/TheMrZZ/mcs/wiki/Score-variables) 
