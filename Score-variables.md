@@ -13,8 +13,8 @@ id = score dummy "Entity's ID"
 ```
 These variables will be added in a Minecraft function, which will automatically create the objectives when the user starts a world, or reload the datapack.
 
-## Checking for an entity's score
-To check a entity's score, just add the selector in square brackets right after the score: 
+## Targeting an entity's score
+To target an entity's score, just add the selector in square brackets right after the variable's name: 
 ```python
 # Get current entity's right clicks
 right_click[@s]
