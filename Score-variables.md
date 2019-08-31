@@ -6,9 +6,15 @@ Score variables are declared with the keyword `score`, followed by an [objective
 ```python
 # Keeps track of the number of right clicks made by a player
 right_click = score minecraft.used:minecraft.carrot_on_a_stick
+
+# Keep track of K/D ratio, in percentage. 1 kill 1 death = 50% K/D. 1 kill 2 deaths = 33% K/D.
 kill_death_ratio = score dummy
-number_of_deaths = score deathCount 'Number of deaths !'
-number_of_kills = score playerKillCount 'Number of kills !'
+
+# Needed to calculate K/D ratio. They will be displayed as "Number of deaths!" and "Number of kills!".
+number_of_deaths = score deathCount 'Number of deaths!'
+number_of_kills = score playerKillCount 'Number of kills!'
+
+# Just a dummy score needed for the examples.
 id = score dummy "Entity's ID"
 ```
 These variables will be added in a Minecraft function, which will automatically create the objectives when the user starts a world, or reload the datapack.
@@ -26,7 +32,7 @@ right_click[@r]
 right_click['TheMrZZ']
 
 # Get an arbitrary skeleton's ID
-id[@e[type=skeleton,limit=1,sort=arbitrary]
+id[@e[type=skeleton,limit=1,sort=arbitrary]]
 ```
 
 ## Operations
