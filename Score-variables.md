@@ -57,6 +57,8 @@ def add_two_kills():
 ```
 As you can see, changing scores in MCS is both lighter and clearer than changing scores in Minecraft Functions.
 
+***
+
 [↩ Previous Page - Variables](https://github.com/TheMrZZ/mcs/wiki/Variables) 
 
 [↪ Next Page - Entity variables](https://github.com/TheMrZZ/mcs/wiki/Entity-variables) 
