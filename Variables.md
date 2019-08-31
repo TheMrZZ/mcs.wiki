@@ -1,12 +1,6 @@
 # Variables
 MCS variables are divided in two categories: static and dynamic variables. Both of them can be created and assigned outside of a function. However, variables declared outside of a function are **constants**: their value can't be changed.
 
-## Table of Content
-* [Static variables](#static-variables)
-* [Dynamic variables](#dynamic-variables)
-  + [Score variables](#score-variables)
-  + [Entity variables](#entity-variables)
-
 ## Static variables
 Static variables are classical Python variables. They take a value, and will be evaluated **at compile time**. For example, the following script:
 ```python
