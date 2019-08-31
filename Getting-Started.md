@@ -8,6 +8,7 @@
 
 ## Check the results
 
+***
 
 [↩ Previous Page - Home](https://github.com/TheMrZZ/mcs/wiki/Home) 
 
