@@ -17,3 +17,8 @@ give @a dirt 64
 tp @a 0 0 0
 tellraw @a [{"text":"abc"}]
 ```
+
+
+[↩ Previous Page - Basics](https://github.com/TheMrZZ/mcs/wiki/Basics) 
+
+[↪ Next Page - Variables](https://github.com/TheMrZZ/mcs/wiki/Variables) 
