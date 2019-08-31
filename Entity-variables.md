@@ -33,12 +33,12 @@ def main():
         /say Hello!
 ```
 Has 4 outputs possible:
-* "<Dinnerbone> Hello!" two times
-* "<Jeb> Hello!" two times
-* "<Dinnerbone> Hello!" followed by "<Jeb> Hello!"
-* "<Jeb> Hello!" followed by "<Dinnerbone> Hello!"
+* `<Dinnerbone> Hello!` two times
+* `<Jeb> Hello!` two times
+* `<Dinnerbone> Hello!` followed by `<Jeb> Hello!`
+* `<Jeb> Hello!` followed by `<Dinnerbone> Hello!`
 
-The reason for that is easy. Every time `random_player` is called, it calls the @r selector. 
+The reason is simple. Every time `random_player` is called, it calls the `@r` selector. 
 
 It means that **entity variables can target different entities**, depending on the context, on the selector, on when they are called... Using the same entity variables at two different moments can give you different outputs. This feature can be handy:
 ```python
@@ -51,3 +51,9 @@ def kill_one_skeleton():
 ```
 
 If you need your selector to target the same entities, just tag them, or run another function as the selector.
+
+***
+
+[↩ Previous Page - Score variables](https://github.com/TheMrZZ/mcs/wiki/Score-variables)
+
+[↪ Next Page - None](https://github.com/TheMrZZ/mcs/wiki/)
