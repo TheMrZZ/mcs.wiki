@@ -21,26 +21,6 @@ However, there are some differences:
 * `if` keyword has multiple uses. It can be used as the classical Python keyword, but can refer to the Minecraft `execute if` keyword.
 * There are more keywords, all related to the `/execute` function : `as`, `at`, `if`, `unless`, `rotated`, `positioned`, `align`... These keywords can chain: `as @a if @s: /say hello!`.
 
-## Commands
-In MCS, you can directly write commands by starting an expression with a forward slash `/`:
-```python
-def main():
-    /say Hello!
-    /give @a dirt 64
-    /tp @a 0 0 0
-    /tellraw @a [{"text":"abc"}]
-```
-Will result in the following Minecraft function:
-```mcfunction
-##########################
-# Function datapack:main #
-##########################
-say Hello!
-give @a dirt 64
-tp @a 0 0 0
-tellraw @a [{"text":"abc"}]
-```
-
 ## Variables
 MCS variables are divided in two categories: static and dynamic variables. Both of them can be created and assigned outside of a function. However, variables declared outside of a function are **constants**: their values can't be changed.
 
