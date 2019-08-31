@@ -9,6 +9,6 @@
 ## Check the results
 
 
-[↩ Previous Page - Home](https://github.com/TheMrZZ/mcs/wiki) 
+[↩ Previous Page - Home](https://github.com/TheMrZZ/mcs/wiki/Home) 
 
-↪ Next page - Syntax
+[↪ Next page - Syntax](https://github.com/TheMrZZ/mcs/wiki/Syntax) 
