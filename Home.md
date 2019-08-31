@@ -66,5 +66,6 @@ scoreboard players set @s right_click 0
 
 If you want to try MCS, go to our [Getting Started](https://github.com/TheMrZZ/mcs/wiki/Getting-Started) page.
 
+***
 
 [↪ Next Page - Getting Started](https://github.com/TheMrZZ/mcs/wiki/Getting-Started)
