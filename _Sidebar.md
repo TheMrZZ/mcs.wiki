@@ -4,3 +4,5 @@
 * ### [Basics](https://github.com/TheMrZZ/mcs/wiki/Basics)
 * ### [Commands](https://github.com/TheMrZZ/mcs/wiki/Commands)
 * ### [Variables](https://github.com/TheMrZZ/mcs/wiki/Variables)
+  * ### [Score Variables](https://github.com/TheMrZZ/mcs/wiki/Score-variables)
+  * ### [Entity Variables](https://github.com/TheMrZZ/mcs/wiki/Entity-variables)
