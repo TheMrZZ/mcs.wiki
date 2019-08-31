@@ -49,6 +49,7 @@ def remove_one_kill():
 def add_two_kills():
     number_of_kills[@a] += 2
 ```
+As you can see, changing scores in MCS is both lighter and clearer than changing scores in Minecraft Functions.
 
 [↩ Previous Page - Variables](https://github.com/TheMrZZ/mcs/wiki/Variables) 
 
