@@ -8,7 +8,10 @@ Learn everything about MCS syntax in this section!
 * [Commands](https://github.com/TheMrZZ/mcs/wiki/Commands)
 * [Variables](https://github.com/TheMrZZ/mcs/wiki/Variables)
   + [Static variables](https://github.com/TheMrZZ/mcs/wiki/Variables#static-variables)
-  + [Dynamic variables](https://github.com/TheMrZZ/mcs/wiki/Variables#dynamic-variables)
+  + [Score variables](https://github.com/TheMrZZ/mcs/wiki/Score-variables)
+  + [Entity variables](https://github.com/TheMrZZ/mcs/wiki/Entity-variables)
+
+***
 
 [↩ Previous Page - Getting Started](https://github.com/TheMrZZ/mcs/wiki/Getting-Started) 
 
