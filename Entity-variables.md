@@ -52,6 +52,35 @@ def kill_one_skeleton():
 
 If you need your selector to target the same entities, just tag them, or run another function as the selector.
 
+## Target an entity with a certain score
+You can target entities that correspond to an entity variable **and** to a score predicate. Just add the score predicate in square brackets, after the entity variable. Let's say you want to target the 10 closest players who died at least one time:
+```python
+deaths = score deathCount 'Number of deaths'
+
+def target_players_who_died():
+    players = @a[limit=10]
+    
+    # Targets only players who died at least once
+    as players[deaths > 0]:
+        /say I died at least once!
+```
+
+You can use `and` and `or` statements to check for complex predicates:
+```python
+deaths = score deathCount 'Number of deaths'
+kills = score playerKillCount 'Number of kills'
+
+def target_players():
+    players = @a[limit=10]
+    
+    # Targets only players who died at least once, AND killed at least one player
+    as players[deaths > 0 and kills > 0]:
+        /say I died at least once, and I killed at least one player!
+    
+    # Targets only players who died at least once, OR killed one player
+    as players[deaths > 0 or kills == 0]:
+        /say I died at least once, or I killed exactly one player.
+```
 ***
 
 [↩ Previous Page - Score variables](https://github.com/TheMrZZ/mcs/wiki/Score-variables)
