@@ -11,22 +11,24 @@ The core values of the language are:
 * **Speed**: A MCS script is way faster to write than Minecraft functions. You can reuse most parts of your code, and convenient features allow developers to code at a fast pace.
 
 ### A small example
-Here is a small example, showing the strength of MCS.
+Here is a small example, showing the strength of MCS. 
 
-MCS:
+In this situation, we want to check every tick if a player killed another player. We'll create a `kills` scoreboard objective for this purpose. If he killed somone, we want him to say "Hello! I just killed someone.", then we want to reset his `kills` score back to 0.
+
+**MCS**:
 ```python
-# Keeps the number of players' right clicks (on a carrot on a stick).
-right_click = score minecraft.used:minecraft.carrot_on_a_stick
+# Keeps the number of players' kills
+kills = score playerKillCount
 
-@minecraft:tick
-def main():
-    # This function runs each tick
-    as @a if right_click[@s] > 0:
-        /say Hello! I'm right clicking.
-        right_click[@s] = 0
+@minecraft:tick # This allows the function "main" to run every tick
+def main():     # We create a function named "main"
+    # This executes the next lines as all players with a number of kills greater than 0
+    as @a[kills > 0]:
+        /say Hello! I just killed someone.  # Make the player say something
+        kills[@s] = 0                       # Reset current entity's "kills" to 0
 ```
 
-Result:
+**Result**:
 ```python
 #----------------------------------------#
 # File datapack/tags/functions/tick.json #
@@ -49,20 +51,25 @@ Result:
 #------------------------#
 # Function datapack:load #
 #------------------------#
-# Keeps the number of players right clicks on a carrot on a stick.
-scoreboard objectives add right_click minecraft.used:minecraft.carrot_on_a_stick
+# Keeps the number of players' kills
+scoreboard objectives add kills playerKillCount
 
 #------------------------#
 # Function datapack:main #
 #------------------------#
-# This function runs each tick
-execute as @a if score @s right_click matches 1.. run function datapack:main_as1
+# We create a function named "main"
+
+# This executes the next lines as all players with a number of kills greater than 0
+execute as @a if score @s kills matches 1.. run function datapack:main_as1
 
 #----------------------------#
 # Function datapack:main_as1 #
 #----------------------------#
-say Hello! I'm right clicking.
-scoreboard players set @s right_click 0
+# Make the player say something
+say Hello! I just killed someone.
+
+# Reset current entity's "kills" to 0
+scoreboard players set @s kills 0
 ```
 
 If you want to try MCS, go to our [Getting Started](https://github.com/TheMrZZ/mcs/wiki/Getting-Started) page.
