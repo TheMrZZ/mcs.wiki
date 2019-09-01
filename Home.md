@@ -49,7 +49,8 @@ Result:
 #------------------------#
 # Function datapack:load #
 #------------------------#
-# Keeps the number of players right clicks on a carrot on a stick.scoreboard objectives add right_click minecraft.used:minecraft.carrot_on_a_stick
+# Keeps the number of players right clicks on a carrot on a stick.
+scoreboard objectives add right_click minecraft.used:minecraft.carrot_on_a_stick
 
 #------------------------#
 # Function datapack:main #
