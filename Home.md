@@ -15,7 +15,7 @@ Here is a small example, showing the strength of MCS.
 
 MCS:
 ```python
-# Keeps the number of players right clicks on a carrot on a stick.
+# Keeps the number of players' right clicks (on a carrot on a stick).
 right_click = score minecraft.used:minecraft.carrot_on_a_stick
 
 @minecraft:tick
