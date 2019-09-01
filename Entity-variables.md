@@ -79,7 +79,7 @@ def target_players():
     
     # Targets only players who died at least once, OR killed one player
     as players[deaths > 0 or kills == 0]:
-        /say I died at least once, or I killed exactly one player.
+        /say I died at least once, or I didn't kill anyone.
 ```
 ***
 
