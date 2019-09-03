@@ -31,18 +31,52 @@ def main():
 
 ## Parameters
 Commands can take parameters. These parameters can either be statics or dynamics variables, depending on the context.
+To learn more about variables, check the [Syntax - Variables](https://github.com/TheMrZZ/mcs/wiki/Variables) page.
 
-```python
+These parameters allow you to change the behaviour of a command, without writing it over and over. You can use dynamic variables for a clearer, more readable command.
+
+### Static parameters
+Let's see a basic example, using static variables as parameters. In order to use them in commands, you need to prepend them with a **dollar** `$`:
+```js
 def main():
-    item = "minecraft:dirt"
     count = 64
-    
-    players = entity @a[tag=need_dirt]
-    kills = score playerKillCount
-    
-    /give players[kills > 0] :item count
+    /give @a minecraft:dirt $count
+    /say Everyone just got $count dirts!
 ```
 
+This will give everyone 64 dirts, and display in the chat
+> Everyone just got 64 dirts!
+
+If you want to change the number of dirts, you just have to change it **once**. Avoiding duplication is a very good programming practice.
+
+Let's see a more advanced (and useful) example. We'll create a script that gives 64 diamonds to the player whose rank is n°1, 32 for the second player etc...
+```js
+# This scores stores the rank of each player
+rank = score dummy
+
+def give_rewards():
+    # We suppose the ranks are already set
+    reward = "minecraft:diamond"
+    count = 64
+    rank = 1
+    players = entity @a
+
+    while count > 0:
+        /give players[rank == $rank] $reward $count
+        rank += 1
+        count /= 2
+```
+This will generate the following function:
+```mcfunction
+# We suppose the ranks are already set
+give @a[scores={rank=1}] minecraft:diamond 64
+give @a[scores={rank=2}] minecraft:diamond 32
+give @a[scores={rank=3}] minecraft:diamond 16
+give @a[scores={rank=4}] minecraft:diamond 8
+give @a[scores={rank=5}] minecraft:diamond 4
+give @a[scores={rank=6}] minecraft:diamond 2
+give @a[scores={rank=7}] minecraft:diamond 1
+```
 ***
 
 [↩ Previous Page - Basics](https://github.com/TheMrZZ/mcs/wiki/Basics) 
