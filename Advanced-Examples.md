@@ -27,9 +27,10 @@ def raycast():
         # Create an anonymous score holding the number of iterations
         iterations = score 0
         success = score false
-        while iterations < config["max_iterations"]:
-            at ^ ^ ^0.1: single_raycast_iteration()
-
+        while not success and iterations < config["max_iterations"]:
+            at ^ ^ ^0.1: 
+                success = single_raycast_iteration()
+          
 def single_raycast_iteration():
     # If the block is what we want
     if block ~ ~ ~ $target_block:
