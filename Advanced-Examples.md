@@ -12,11 +12,12 @@ Let's code a raycast. The rules will be the following:
 * On a failure, the player will be killed.
 
 Let's code it:
-```js
+```py
 config = score dummy config
 target_block = "minecraft:dirt"
 new_block = "minecraft:diamond_block"
 
+# This raycast replaces the first dirt block in sight by a diamond block.
 def raycast():
     # Rotate as the player
     rotated as @s anchored eyes positionned ^ ^ ^:
@@ -26,10 +27,14 @@ def raycast():
         
         # Create an anonymous score holding the number of iterations
         iterations = score 0
+        # Create another anonymous score, holding true if a dirt block was found, false otherwise.
         success = score false
-        while not success and iterations < config["max_iterations"]:
-            at ^ ^ ^0.1: 
-                success = single_raycast_iteration()
+        
+        # Loop a maximum of 50 times, and stops on dirt block.
+        as @e[type=minecraft:area_effect_cloud,distance=..1,tag=$marker_tag,limit=1]:
+            while not success and iterations < config["max_iterations"]:
+                at ^ ^ ^0.1: 
+                    success = single_raycast_iteration()
           
 def single_raycast_iteration():
     # If the block is what we want
