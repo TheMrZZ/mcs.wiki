@@ -1,5 +1,21 @@
 # Advanced Examples
 
+## Make a Random Number Generator
+Let's make a Pseudo Random Number Generator (PRNG), more specifically a [Linear Congruential Generator](https://en.wikipedia.org/wiki/Linear_congruential_generator). They are the easiest one to implement: take a number, multiply it by a constant `a`, add a constant `c`, then take the modulus by `m`. You get a new, pseudo-random number.
+
+We'll take a modulus of 8 388 608 (2^23), so our numbers will be between 0 and 2^23.
+Our multiplier `a` will be 65 793, and we'll take an increment `c` of 4 282 663.
+
+```
+random = score random dummy 'Pseudo-Random Number Generator'
+random['a'] = 988569
+random['c'] = 14785
+random['m'] = 2**23
+
+def prng():
+    
+```
+
 ## Raycast
 Let's code a raycast. The rules will be the following:
 * An area effect cloud will be used as the raycast marker.
