@@ -2,21 +2,16 @@
 Entity variables hold a selector. They allows you to avoid rewriting the same selector everywhere, and a descriptive variable's name will increase readability. 
 
 ## Declaration
-Entity's variables are declared this way:
+Entity's variables are declared with the keyword `entity`, followed by a selector, a name or a UUID:
 ```python
-players = @a
-creepers = @e[type=creeper]
-closest_skeleton = @e[type=skeleton,limit=1,sort=nearest]
-```
-Currently, the language does not support names and UUIDs as selectors. For example, the following examples are not entity variables:
-```python
-# This will not create an entity's selector, but just a static string.
-themrzz = 'TheMrZZ'
+players = entity @a
+creepers = entity @e[type=creeper]
+closest_skeleton = entity @e[type=skeleton,limit=1,sort=nearest]
 
-# This will not compile at all.
-themrzz = b14fe818-a855-01de-c917-2e8t2b103e08
-```
+themrzz = entity TheMrZZ
 
+random_player = entity b14fe818-a855-01de-c917-2e8t2b103e08
+```
 
 ## Selector's evaluation
 Keep in mind that those selectors are evaluated at **runtime**.
