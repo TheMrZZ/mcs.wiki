@@ -96,6 +96,34 @@ def print_random_stuff_again():
 
 _To achieve this check, MCS will check if the score doesn't match anything. That is, if the score doesn't match `0..`, and doesn't match `..0` either._
 
+## Anonymous scores
+### Overview
+Sometimes, you need a dummy score just to hold a value, and make operations on it. You don't need it to be read by players, and you don't want to create a new objective just for it. That's where anonymous scores can help.
+
+Anonymous score are dynamic variables, holding an integer. They are not accessible in-game (at least not easily), but have several advantages:
+- You don't need to create a new objective for it
+- You don't need to give it any name, or objective criterion
+- They're created and initialized in one line
+- They're as performant as normal scores
+
+### Declaration
+To declare an anonymous score, just create a score with no name, no criterion, but with a value:
+```python
+def main():
+    anonymous_score = score 0   # This creates an anonymous score, initialized at 0
+```
+If you declare an anonymous score outside of a function's scope, it will be initialized when the datapack is reloaded, or when the world is launched.
+
+### Usage
+Anonymous score are used like any other variable, and can be passed as function's arguments. Let's take an example. We want to teleport the player executing the function to where he's looking, 1 block at a time. We stop if the players gets teleported on a diamond_ore, or if we already teleported him 50 times.
+```python
+def tp_to_diamond():
+    teleportations = score 0
+    while teleportations < 50 and not block ~ ~ ~ diamond_ore:
+        /tp @s ^ ^ ^1
+        /teleportations += 1
+```
+Anonymous scores are especially useful in iterations, to hold functions' return values, and to hold intermediate operations results.
 ***
 [↩ Previous Page - Variables](https://github.com/TheMrZZ/mcs/wiki/Variables) 
 
