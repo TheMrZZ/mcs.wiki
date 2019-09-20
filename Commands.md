@@ -33,10 +33,12 @@ def main():
 Commands can take parameters. These parameters can either be statics or dynamics variables, depending on the context.
 To learn more about variables, check the [Syntax - Variables](https://github.com/TheMrZZ/mcs/wiki/Variables) page.
 
-These parameters allow you to change the behaviour of a command, without writing it over and over. You can use dynamic variables for a clearer, more readable command.
+These parameters allow you to change the behaviour of a command, without writing it over and over. You can use dynamic variables for a clearer, more readable command. 
+
+In order to use parameters in commands, you need to prepend them with a **dollar** `$`. This is true for both static and dynamic variables.
 
 ### Static parameters
-Let's see a basic example, using static variables as parameters. In order to use them in commands, you need to prepend them with a **dollar** `$`:
+Let's see a basic example, using static variables as parameters.
 ```js
 def main():
     count = 64
@@ -62,7 +64,7 @@ def give_rewards():
     players = entity @a
 
     while count > 0:
-        /give players[rank == $rank] $reward $count
+        /give $players[rank == $rank] $reward $count
         rank += 1
         count /= 2
 ```
