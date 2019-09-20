@@ -15,7 +15,7 @@ random_player = entity b14fe818-a855-01de-c917-2e8t2b103e08
 
 ## Selector's evaluation
 Keep in mind that those selectors are evaluated at **runtime**.
-For example, let's say two players are connected, "Dinnerbone" and "Jeb".
+For example, let's say two players are connected, "Dinnerbone" and "jeb_".
 
 The following code:
 ```python
@@ -29,9 +29,9 @@ def main():
 ```
 Has 4 outputs possible:
 * `<Dinnerbone> Hello!` two times
-* `<Jeb> Hello!` two times
-* `<Dinnerbone> Hello!` followed by `<Jeb> Hello!`
-* `<Jeb> Hello!` followed by `<Dinnerbone> Hello!`
+* `<jeb_> Hello!` two times
+* `<Dinnerbone> Hello!` followed by `<jeb_> Hello!`
+* `<jeb_> Hello!` followed by `<Dinnerbone> Hello!`
 
 The reason is simple. Every time `random_player` is called, it calls the `@r` selector. 
 
