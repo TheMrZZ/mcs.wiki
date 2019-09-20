@@ -96,7 +96,6 @@ def print_random_stuff_again():
 
 _To achieve this check, MCS will check if the score doesn't match anything. That is, if the score doesn't match `0..`, and doesn't match `..0` either._
 
-
 ***
 [↩ Previous Page - Variables](https://github.com/TheMrZZ/mcs/wiki/Variables) 
 
