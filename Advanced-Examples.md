@@ -35,7 +35,7 @@ Let's code a raycast. The rules will be the following:
 
 Let's code it:
 ```py
-config = score dummy config
+config = score config dummy
 target_block = "minecraft:dirt"
 new_block = "minecraft:diamond_block"
 
