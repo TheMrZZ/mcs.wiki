@@ -158,7 +158,7 @@ You can see that the `player` parameter will target the same entity, two times i
 
 #### Score variables
 You can use a **specific** score as a parameter, but you can't use a whole score. For example:
-```
+```python
 # A random function with one parameter
 def random_function(parameter):
     pass
@@ -194,7 +194,9 @@ def main():
         /say [main]: kills['Searge'] is equal to ONE
 ```
 Running the `main` function will display the following messages:
-- `[set_to_one]: player_kills is equal to 1`
-- `[main]: kills['Searge'] is equal to ZERO`
+
+> `[set_to_one]: player_kills is equal to 1`
+
+> `[main]: kills['Searge'] is equal to ZERO`
 
 This behavior is easy to understand. The score `kills` for the player `Searge` is first evaluated to 0, then this zero is passed to the function. The function doesn't know this zero represents the kills of Searge, so when setting it to 1, this does not change the `kills` score of `Searge`.
