@@ -30,12 +30,12 @@ def main():
 ```
 
 ## Parameters
-Commands can take parameters. These parameters can either be statics or dynamics variables, depending on the context.
+Commands can take parameters. These command parameters can either be statics or dynamics variables, depending on the context.
 To learn more about variables, check the [Syntax - Variables](https://github.com/TheMrZZ/mcs/wiki/Variables) page.
 
-These parameters allow you to change the behaviour of a command, without writing it over and over. You can use dynamic variables for a clearer, more readable command. 
+Command parameters allow you to change the behaviour of a command, without writing it over and over. You can use dynamic variables for a clearer, more readable command. 
 
-In order to use parameters in commands, you need to prepend them with a **dollar** `$`. This is true for both static and dynamic variables.
+In order to use command parameters, you need to prepend them with a **dollar** `$`. This is true for both static and dynamic variables.
 
 ### Static parameters
 Let's see a basic example, using static variables as parameters.
@@ -51,6 +51,20 @@ This will give everyone 64 dirts, and display in the chat
 
 If you want to change the number of dirts, you just have to change it **once**. Avoiding duplication is a very good programming practice.
 
+### Dynamic variables
+You can use dynamic variables as command parameters too. Let's look at an example using score and entity variables. Let's say we have 2 teams of players (red and blue). We want to know which players killed more than 3 opponents.
+```python
+kills = score kills playerKillCount 'Number of kills'
+
+def main():
+    reds = entity @a[team=red]
+    blues = entity @a[team=blue]
+    
+    /say In the red team, the players with more than 3 kills are: $reds[kills > 3]
+    /say In the blue team, the players with 0 kill are: $blues[kills == 0]
+```
+
+### Both at the same time
 Let's see a more advanced (and useful) example. We'll create a script that gives 64 diamonds to the player whose rank is n°1, 32 for the second player etc...
 ```js
 # This scores stores the rank of each player
