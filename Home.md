@@ -18,7 +18,7 @@ In this situation, we want to check every tick if a player killed another player
 **MCS**:
 ```python
 # Keeps the number of players' kills
-kills = score playerKillCount kills
+kills = score kills playerKillCount 'Number of kills'
 
 @minecraft:tick # This allows the function "main" to run every tick
 def main():     # We create a function named "main"
