@@ -19,7 +19,7 @@ For example, let's say two players are connected, "Dinnerbone" and "Jeb".
 
 The following code:
 ```python
-random_player = @r
+random_player = entity @r
 
 def main():
     as random_player:
@@ -37,7 +37,7 @@ The reason is simple. Every time `random_player` is called, it calls the `@r` se
 
 It means that **entity variables can target different entities**, depending on the context, on the selector, on when they are called... Using the same entity variables at two different moments can give you different outputs. This feature can be handy:
 ```python
-random_skeleton = @e[type=skeleton,limit=1,sort=random]
+random_skeleton = entity @e[type=skeleton,limit=1,sort=random]
 
 # This will kill a random skeleton each time you call this function.
 def kill_one_skeleton():
@@ -50,10 +50,10 @@ If you need your selector to target the same entities, just tag them, or run ano
 ## Target an entity with a certain score
 You can target entities that correspond to an entity variable **and** to a score predicate. Just add the score predicate in square brackets, after the entity variable. Let's say you want to target the 10 closest players who died at least one time:
 ```python
-deaths = score deathCount 'Number of deaths'
+deaths = score deaths deathCount 'Number of deaths'
 
 def target_players_who_died():
-    players = @a[limit=10]
+    players = entity @a[limit=10,sort=nearest]
     
     # Targets only players who died at least once
     as players[deaths > 0]:
@@ -62,18 +62,16 @@ def target_players_who_died():
 
 You can use `and` and `or` statements to check for complex predicates:
 ```python
-deaths = score deathCount 'Number of deaths'
-kills = score playerKillCount 'Number of kills'
+deaths = score deaths deathCount 'Number of deaths'
+kills = score kills playerKillCount 'Number of kills'
 
-def target_players():
-    players = @a[limit=10]
-    
+def target_players():    
     # Targets only players who died at least once, AND killed at least one player
-    as players[deaths > 0 and kills > 0]:
+    as @a[deaths > 0 and kills > 0]:
         /say I died at least once, and I killed at least one player!
     
     # Targets only players who died at least once, OR killed one player
-    as players[deaths > 0 or kills == 0]:
+    as @a[deaths > 0 or kills == 0]:
         /say I died at least once, or I didn't kill anyone.
 ```
 ***
