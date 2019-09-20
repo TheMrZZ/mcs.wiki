@@ -6,14 +6,20 @@ Let's make a Pseudo Random Number Generator (PRNG), more specifically a [Linear 
 We'll take a modulus of 8 388 608 (2^23), so our numbers will be between 0 and 2^23.
 Our multiplier `a` will be 65 793, and we'll take an increment `c` of 4 282 663.
 
-```
+```python
 random = score random dummy 'Pseudo-Random Number Generator'
-random['a'] = 988569
-random['c'] = 14785
-random['m'] = 2**23
+a = 988569
+c = 14785
+m = 2**23
 
 def prng():
+    if random['seed'] == None:
+        random['seed'] = /time query gametime
     
+    if random['result'] == None:
+        random['result'] = random['seed']
+    
+    random['result'] = (random['result'] * a + c) % m
 ```
 
 ## Raycast
