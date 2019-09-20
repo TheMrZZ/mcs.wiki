@@ -6,3 +6,8 @@
 * ### [Variables](https://github.com/TheMrZZ/mcs/wiki/Variables)
   * ### [Score Variables](https://github.com/TheMrZZ/mcs/wiki/Score-variables)
   * ### [Entity Variables](https://github.com/TheMrZZ/mcs/wiki/Entity-variables)
+
+***
+### Examples:
+* ### [PRNG](https://github.com/TheMrZZ/mcs/wiki/Example---PRNG)
+* ### [Raycast](https://github.com/TheMrZZ/mcs/wiki/Example---Raycast)
