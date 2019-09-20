@@ -1,11 +1,11 @@
 # Pseudo Random Number Generator
-### Objective
+## Objective
 Let's make a Pseudo Random Number Generator (PRNG), more specifically a [Linear Congruential Generator](https://en.wikipedia.org/wiki/Linear_congruential_generator). They are the easiest one to implement: take a number, multiply it by a constant `a`, add a constant `c`, then take the modulus by `m`. You get a new, pseudo-random number.
 
 We'll take a modulus of 8 388 608 (2^23), so our numbers will be between 0 and 2^23.
 Our multiplier `a` will be 65 793, and we'll take an increment `c` of 4 282 663.
 
-### The code
+## The code
 ```python
 random = score random dummy 'Pseudo-Random Number Generator'
 a = 988569
@@ -24,7 +24,7 @@ def prng():
     random['result'] = (random['result'] * a + c) % m
 ```
 
-### Explanation
+## Explanation
 Let's detail this example.
 
 ```python
