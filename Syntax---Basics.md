@@ -1,4 +1,4 @@
-# Syntax - Basics
+# Syntax - The Basics
 
 The MCS language has a Python-like syntax. Mainly:
 * Blocks are separated based on their indentation, and always follow a colon.
