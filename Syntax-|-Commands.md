@@ -1,4 +1,4 @@
-# Syntax - Command
+# Syntax - Commands
 ## Declaration
 In MCS, you can directly write commands by starting an expression with a forward slash `/`:
 ```python
