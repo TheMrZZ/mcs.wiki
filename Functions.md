@@ -39,6 +39,12 @@ This code will result in the following `.mcfunction` file:
 say Inside the "main" function!
 ```
 
+To learn more about statements, visit the following links:
+- [[Logical Statements | Logical-Statements]]
+- [[Commands | Commands]]
+- [Parameters](#Parameters)
+- [Return values](#Returning-Values)
+
 ## Calling a function
 In MCS, you can call functions from other functions:
 ```python
@@ -120,7 +126,7 @@ If you run the `main` function, it will say (in order):
 As you can see, we get different outputs by calling the same function, with different parameters.
 
 ### Static parameters
-Static parameters behave **exactly** like static variables. They are evaluated at **build time**, and can take directly any value accepted for a static variable.
+Static parameters behave **exactly** like [[static variables | Variables#static-variables]]. They are evaluated at **build time**, and can take directly any value accepted for a static variable.
 
 For example, in the following example, `main_1` and `main_2` do exactly the same thing:
 ```python
@@ -159,11 +165,11 @@ You can see that the `player` parameter will target the same entity, two times i
 #### Score variables
 You can use a **specific** score as a parameter, but you can't use a whole score. For example:
 ```python
+kills = score kills playerKillCount
+
 # A random function with one parameter
 def random_function(parameter):
     pass
-
-kills = score kills playerKillCount
 
 # That's correct
 def correct():
@@ -200,3 +206,26 @@ Running the `main` function will display the following messages:
 > `[main]: kills['Searge'] is equal to ZERO`
 
 This behavior is easy to understand. The score `kills` for the player `Searge` is first evaluated to 0, then this zero is passed to the function. The function doesn't know this zero represents the kills of Searge, so when setting it to 1, this does not change the `kills` score of `Searge`.
+
+## Returning Values
+### Overview
+In MCS, functions can return a value. You can return the same values a parameter can take: static variables, tagged entities, or specific scores.
+
+### Syntax
+To return a value, use the `return` keyword, followed by the value you want to return.
+
+```python
+kills = score kills playerKillCount
+deaths = score deaths deathCount
+
+def get_kd_ratio(player_kills, player_deaths):
+    # This function returns the Kill/Death Ratio (K/D Ratio) of a player, in percentage
+    # K/D is equal to number of kills divided by number of deaths + number of kills.
+    # For example, 4 kills and 2 deaths = 4 / (4 + 2) = 4 / 6 = 2/3 = 66% K/D ratio
+    return 100 * player_kills / (player_kills + player_deaths)
+
+def main():
+    searge_kd_ratio = get_kd_ratio(kills['Searge'], deaths['Searge'])
+```
+
+In this example, the `searge_kd_ratio` will hold Searge's K/D ratio in percentage.
