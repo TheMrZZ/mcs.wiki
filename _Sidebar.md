@@ -3,10 +3,11 @@
 ### [[Syntax | Syntax]]
 * ### [Basic](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Basics)
 * ### [Functions](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Functions)
+* ### [Function Tags](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Function-tags)
 * ### [Commands](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Commands)
 * ### [Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Variables)
-  * ### [[Score Variables | Score Variables]]
-  * ### [[Entity Variables | Entity Variables]]
+  * ### [Score Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Score-variables)
+  * ### [Entity Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Entity-variables)
 
 ***
 ### Examples:
