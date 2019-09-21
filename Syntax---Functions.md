@@ -1,4 +1,4 @@
-# Functions
+# Syntax - Functions
 MCS functions are just like Python functions, with a little difference: they translate to `.mcfunction` files.
 
 ## Declaration
