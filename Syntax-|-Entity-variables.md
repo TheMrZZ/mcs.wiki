@@ -78,4 +78,4 @@ def target_players():
 
 [↩ Previous Page - Score variables](https://github.com/TheMrZZ/mcs/wiki/Score-variables)
 
-[↪ Next Page - None](https://github.com/TheMrZZ/mcs/wiki/)
+[↪ Next Page - Special variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Special-variables)
