@@ -229,3 +229,8 @@ def main():
 ```
 
 In this example, the `searge_kd_ratio` will hold Searge's K/D ratio in percentage.
+
+***
+[↩ Previous Page - Basics](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Basics) 
+
+[↪ Next Page - Function Tags](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Function-tags) 
