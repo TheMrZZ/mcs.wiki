@@ -15,4 +15,4 @@ However, there are some differences:
 ***
 [↩ Previous Page - Syntax](https://github.com/TheMrZZ/mcs/wiki/Syntax) 
 
-[↪ Next Page - Commands](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Functions) 
+[↪ Next Page - Functions](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Functions) 
