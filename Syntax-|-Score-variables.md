@@ -125,6 +125,6 @@ def tp_to_diamond():
 ```
 Anonymous scores are especially useful in iterations, to hold functions' return values, and to hold intermediate operations results.
 ***
-[↩ Previous Page - Variables](https://github.com/TheMrZZ/mcs/wiki/Variables) 
+[↩ Previous Page - Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Variables) 
 
-[↪ Next Page - Entity variables](https://github.com/TheMrZZ/mcs/wiki/Entity-variables) 
+[↪ Next Page - Entity variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Entity-variables) 
