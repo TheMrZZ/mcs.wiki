@@ -8,6 +8,7 @@
 * ### [Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Variables)
   * ### [Score Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Score-variables)
   * ### [Entity Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Entity-variables)
+  * ### [Special Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Special-variables)
 
 ***
 ### Examples:
