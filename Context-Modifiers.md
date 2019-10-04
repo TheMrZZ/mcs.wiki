@@ -78,7 +78,7 @@ Context modifiers work with all Python's keywords. This means that all modifiers
 
 ## A few examples
 Let's look at a few context modifier examples:
-```
+```py
 # Makes a random player face a sheep
 def face_a_sheep():
     as @r at @s facing @e[type=sheep,limit=1,sort=nearest]:
