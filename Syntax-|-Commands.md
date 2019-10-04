@@ -95,6 +95,6 @@ give @a[scores={rank=7}] minecraft:diamond 1
 ```
 ***
 
-[↩ Previous Page - Basics](https://github.com/TheMrZZ/mcs/wiki/Basics) 
+[↩ Previous Page - Basics](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Basics) 
 
-[↪ Next Page - Variables](https://github.com/TheMrZZ/mcs/wiki/Variables) 
+[↪ Next Page - Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Variables) 
