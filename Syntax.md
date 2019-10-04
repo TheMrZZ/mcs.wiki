@@ -4,12 +4,15 @@ MCS has an easy syntax, directly derived from Python's syntax.
 Learn everything about MCS syntax in this section!
 
 ## Table of Content
-* [Basics](https://github.com/TheMrZZ/mcs/wiki/Basics)
-* [Commands](https://github.com/TheMrZZ/mcs/wiki/Commands)
-* [Variables](https://github.com/TheMrZZ/mcs/wiki/Variables)
-  + [Static variables](https://github.com/TheMrZZ/mcs/wiki/Variables#static-variables)
-  + [Score variables](https://github.com/TheMrZZ/mcs/wiki/Score-variables)
-  + [Entity variables](https://github.com/TheMrZZ/mcs/wiki/Entity-variables)
+* [Basic](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Basics)
+* [Functions](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Functions)
+* [Function Tags](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Function-tags)
+* [Commands](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Commands)
+* [Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Variables)
+  + [Score Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Score-variables)
+  + [Entity Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Entity-variables)
+  + [Special Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Special-variables)
+* [Context Modifiers (/execute)](https://github.com/TheMrZZ/mcs/wiki/Context-Modifiers)
 
 ***
 
