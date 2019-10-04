@@ -18,4 +18,4 @@ Learn everything about MCS syntax in this section!
 
 [↩ Previous Page - Getting Started](https://github.com/TheMrZZ/mcs/wiki/Getting-Started) 
 
-[↪ Next Page - Basics](https://github.com/TheMrZZ/mcs/wiki/Basics) 
+[↪ Next Page - Basics](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Basics) 
