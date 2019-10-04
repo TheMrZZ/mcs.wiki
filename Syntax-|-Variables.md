@@ -32,6 +32,6 @@ They are very light and powerful, but are unusual, since this concept does not e
 * [Entity variables](https://github.com/TheMrZZ/mcs/wiki/Entity-variables)
 
 ***
-[↩ Previous Page - Commands](https://github.com/TheMrZZ/mcs/wiki/Commands) 
+[↩ Previous Page - Commands](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Commands) 
 
-[↪ Next Page - Score variables](https://github.com/TheMrZZ/mcs/wiki/Score-variables) 
+[↪ Next Page - Score variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Score-variables) 
