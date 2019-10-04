@@ -72,3 +72,15 @@ You'll have to split the condition in two:
         if number_of_function_calls < 10:
             /say I've been chosen!
 ```
+
+## Note
+Context modifiers work with all Python's keywords. This means that all modifiers are hard-coded in MCS compiler. If a snapshot adds a new `/execute` subcommand, it won't be instantly added to MCS. You can create an issue on Github to ask for the addition of this new modifier.
+
+## A few examples
+Let's look at a few context modifier examples:
+```
+# Makes a random player face a sheep
+def face_a_sheep():
+    as @r at @s facing @e[type=sheep,limit=1,sort=nearest]:
+        /tp @s ~ ~ ~ ~ ~
+```
