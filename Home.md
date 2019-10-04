@@ -1,6 +1,4 @@
 # MCS - Minecraft Script
-[↪ Next Page - Getting Started](https://github.com/TheMrZZ/mcs/wiki/Getting-Started)
-
 MCS - shorthand for "Minecraft Script" - is a new language, aimed to easily create powerful Minecraft Datapacks. MCS is both a language and a compiler. The compiler transform your scripts into a fully-fledged datapack.
 
 ### Values
