@@ -28,3 +28,9 @@ def main():
 ```
 
 When compiling MCS files, you need to give a name to your datapack. If you name it "random_datapack", this example will display "This function is in the datapack random_datapack".
+
+
+***
+[↩ Previous Page - Score Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Score-variables) 
+
+[↪ Next Page - Context Modifiers (/execute)](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Context-Modifiers)
