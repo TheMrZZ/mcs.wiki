@@ -1,6 +1,6 @@
 # Context Modifiers (/execute)
 ## Overview
-Arguably, the most important function in Minecraft is `/execute`. It allows you to change the context of execution, and to put conditions on it.
+Arguably, the most important function in Minecraft is `/execute`. It allows you to change the context of a command's execution, and to put conditions on it.
 
 The importance of this command led MCS create a new syntax to support context modification.
 
