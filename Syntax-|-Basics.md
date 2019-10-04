@@ -12,6 +12,7 @@ However, there are some differences:
 * `if` keyword has multiple uses. It can be used as the classical Python keyword, but can refer to the Minecraft `execute if` keyword.
 * There are more keywords, all related to the `/execute` function : `as`, `at`, `if`, `unless`, `rotated`, `positioned`, `align`... These keywords can chain: `as @a if @s: /say hello!`.
 
+***
 [↩ Previous Page - Syntax](https://github.com/TheMrZZ/mcs/wiki/Syntax) 
 
-[↪ Next Page - Commands](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Commands) 
+[↪ Next Page - Commands](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Functions) 
