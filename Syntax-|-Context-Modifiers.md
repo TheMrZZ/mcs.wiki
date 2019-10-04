@@ -84,3 +84,6 @@ def face_a_sheep():
     as @r at @s facing @e[type=sheep,limit=1,sort=nearest]:
         /tp @s ~ ~ ~ ~ ~
 ```
+
+***
+[↩ Previous Page - Special Variables](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Special-variables) 
