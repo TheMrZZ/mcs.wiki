@@ -88,3 +88,9 @@ def kill_sheeps():
 ```
 
 In this example, sheeps will be killed each tick. On reload, cows will be killed. By calling `/function #killers:animal`, you will kill both cows and sheeps. You monster.
+
+
+***
+[↩ Previous Page - Functions](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Functions) 
+
+[↪ Next Page - Commands](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Command)
