@@ -93,4 +93,4 @@ In this example, sheeps will be killed each tick. On reload, cows will be killed
 ***
 [↩ Previous Page - Functions](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Functions) 
 
-[↪ Next Page - Commands](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Command)
+[↪ Next Page - Commands](https://github.com/TheMrZZ/mcs/wiki/Syntax-|-Commands)
