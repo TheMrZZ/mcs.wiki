@@ -11,6 +11,7 @@ However, there are some differences:
 * You can't write all your code outside of functions. Only constant variables assignment is allowed there.
 * `if` keyword has multiple uses. It can be used as the classical Python keyword, but can refer to the Minecraft `execute if` keyword.
 * There are more keywords, all related to the `/execute` function : `as`, `at`, `if`, `unless`, `rotated`, `positioned`, `align`... These keywords can chain: `as @a if @s: /say hello!`.
+* Finally, you don't need the `global` and `nonlocal` keywords to use global and nonlocal variables. Just use them as any variables.
 
 ***
 [↩ Previous Page - Syntax](https://github.com/TheMrZZ/mcs/wiki/Syntax) 
