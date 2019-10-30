@@ -121,7 +121,7 @@ def tp_to_diamond():
     teleportations = score 0
     while teleportations < 50 and not block ~ ~ ~ diamond_ore:
         /tp @s ^ ^ ^1
-        /teleportations += 1
+        teleportations += 1
 ```
 Anonymous scores are especially useful in iterations, to hold functions' return values, and to hold intermediate operations results.
 ***
